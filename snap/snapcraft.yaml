@@ -25,7 +25,7 @@ icon: snap/gui/verdigris-protocol.svg
 grade: stable
 confinement: strict
 compression: lzo
-license: MIT AND CC0-1.0 AND Apache-2.0 AND OFL-1.1
+license: GPL-3.0-or-later AND MIT AND CC0-1.0 AND Apache-2.0 AND OFL-1.1
 website: https://github.com/LinuxGroove/verdigris-protocol
 source-code: https://github.com/LinuxGroove/verdigris-protocol
 issues: https://github.com/LinuxGroove/verdigris-protocol/issues

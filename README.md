@@ -49,5 +49,5 @@ Screenshots of every deck and menu are in [docs/screenshots](docs/screenshots/RE
 
 ## License
 
-The code is MIT (see [LICENSE](LICENSE)). The art and sounds are CC0, apart
-from COGITO's and the fonts; see [CREDITS.md](CREDITS.md).
+The code is free software under the GNU General Public License, version 3 or later (see [LICENSE](LICENSE)). The art and
+sounds are CC0, apart from COGITO's and the fonts; see [CREDITS.md](CREDITS.md). Commits made before 2026-11-30 were published under the MIT license, and copies of them stay under it.

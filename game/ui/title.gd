@@ -264,6 +264,7 @@ func show_about() -> void:
 	_text("Created by", true)
 	_text("Drew VanDine\nKaden VanDine\nKen VanDine")
 	_text("A LinuxGroove game, made with Godot and COGITO, Quaternius' Sci-Fi kits, and Kenney's sounds and fonts.", true)
+	_text("Free software under the GNU General Public License, version 3 or later.", true)
 	_text("Version %s" % GameConfig.version(), true)
 	_back(show_main)
 	LGUi.focus_first(_col)
